@@ -1,0 +1,11 @@
+{
+  "name": "bouzina — بوزينة",
+  "short_name": "bouzina",
+  "description": "منصة بلدية بوزينة الرقمية: السوق المحلي، السلامة، البلدية، والسياحة",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#faf8f5",
+  "theme_color": "#14452f",
+  "lang": "ar",
+  "dir": "rtl"
+}
